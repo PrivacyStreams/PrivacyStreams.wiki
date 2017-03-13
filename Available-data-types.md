@@ -21,8 +21,8 @@ This document contains all types of personal data available in PrivacyStreams.
 
 ## BaseAccessibilityEvent
 Package: `com.github.privacystreams.accessibility`
-
 Base Accessibility event.
+
 ### Fields
 | Reference | Name | Type | Description |
 |----|----|----|----|
@@ -39,8 +39,8 @@ Base Accessibility event.
 
 ## BrowserSearch
 Package: `com.github.privacystreams.accessibility`
-
 A browser search activity.
+
 ### Fields
 | Reference | Name | Type | Description |
 |----|----|----|----|
@@ -54,8 +54,8 @@ A browser search activity.
 
 ## BrowserVisit
 Package: `com.github.privacystreams.accessibility`
-
 A website visit event.
+
 ### Fields
 | Reference | Name | Type | Description |
 |----|----|----|----|
@@ -71,8 +71,8 @@ A website visit event.
 
 ## TextEntry
 Package: `com.github.privacystreams.accessibility`
-
 User input text.
+
 ### Fields
 | Reference | Name | Type | Description |
 |----|----|----|----|
@@ -91,8 +91,8 @@ User input text.
 
 ## UIAction
 Package: `com.github.privacystreams.accessibility`
-
 A UI action, such as a view is clicked, selected, etc.
+
 ### Fields
 | Reference | Name | Type | Description |
 |----|----|----|----|
@@ -110,8 +110,8 @@ A UI action, such as a view is clicked, selected, etc.
 
 ## Audio
 Package: `com.github.privacystreams.audio`
-
 An audio record.
+
 ### Fields
 | Reference | Name | Type | Description |
 |----|----|----|----|
@@ -121,13 +121,13 @@ An audio record.
 ### Providers
 | Type | Reference & Description |
 |----|----|
-| `Function<Void,SingleItemStream>` | `Audio.record(long duration)` <br> - Provide an Audio item.  The audio is recorded from microphone for a certain duration of time. |
-| `Function<Void,MultiItemStream>` | `Audio.recordPeriodic(long durationPerRecord, long interval)` <br> - Provide a live stream of Audio items.  The audios are recorded from microphone periodically every certain time interval,  and each Audio item is a certain duration of time long.  For example, <code>recordPeriodic(1000, 4000)</code> will record audio from 0s-1s, 5s-6s, 10s-11s, ... |
+| `Function<Void,SingleItemStream>` | `Audio.record(long duration)` <br> - Provide an Audio item.  The audio is recorded from microphone for a certain duration of time.<br> `duration`: the time duration of audio. |
+| `Function<Void,MultiItemStream>` | `Audio.recordPeriodic(long durationPerRecord, long interval)` <br> - Provide a live stream of Audio items.  The audios are recorded from microphone periodically every certain time interval,  and each Audio item is a certain duration of time long.  For example, <code>recordPeriodic(1000, 4000)</code> will record audio from 0s-1s, 5s-6s, 10s-11s, ...<br> `durationPerRecord`: the time duration of each audio record, in milliseconds.<br> `interval`: the time interval between each two records, in milliseconds. |
 
 ## Contact
 Package: `com.github.privacystreams.communication`
-
 The information of a contact.
+
 ### Fields
 | Reference | Name | Type | Description |
 |----|----|----|----|
@@ -143,8 +143,8 @@ The information of a contact.
 
 ## Message
 Package: `com.github.privacystreams.communication`
-
 A text message. It could be from SMS, WhatsApp, Facebook, etc.
+
 ### Fields
 | Reference | Name | Type | Description |
 |----|----|----|----|
@@ -163,8 +163,8 @@ A text message. It could be from SMS, WhatsApp, Facebook, etc.
 
 ## Phonecall
 Package: `com.github.privacystreams.communication`
-
 The information of a phonecall.
+
 ### Fields
 | Reference | Name | Type | Description |
 |----|----|----|----|
@@ -180,8 +180,8 @@ The information of a phonecall.
 
 ## MockItem
 Package: `com.github.privacystreams.core.providers.mock`
-
 A random item for testing.
+
 ### Fields
 | Reference | Name | Type | Description |
 |----|----|----|----|
@@ -194,22 +194,22 @@ A random item for testing.
 ### Providers
 | Type | Reference & Description |
 |----|----|
-| `Function<Void,MultiItemStream>` | `MockItem.asUpdates(List<MockObject> mockObjects, long interval)` <br> - Provide a live stream of MockItem items, which are from a given list. |
-| `Function<Void,MultiItemStream>` | `MockItem.asRandomUpdates(int maxInt, double maxDouble, long interval)` <br> - Provide a live stream of MockItem items, which are randomly generated. |
-| `Function<Void,MultiItemStream>` | `MockItem.asHistory(List<MockObject> mockObjects)` <br> - Provide a list of MockItem items, which are from a given list. |
-| `Function<Void,MultiItemStream>` | `MockItem.asRandomHistory(int maxInt, double maxDouble, int count)` <br> - Provide a list of MockItem items, which are randomly generated. |
-| `Function<Void,SingleItemStream>` | `MockItem.asItem(MockObject mockObject)` <br> - Provide a MockItem item, which is based on an given MockObject. |
+| `Function<Void,MultiItemStream>` | `MockItem.asUpdates(List<MockObject> mockObjects, long interval)` <br> - Provide a live stream of MockItem items, which are from a given list.<br> `mockObjects`: the list of mock data<br> `interval`: the interval between each two items, in milliseconds |
+| `Function<Void,MultiItemStream>` | `MockItem.asRandomUpdates(int maxInt, double maxDouble, long interval)` <br> - Provide a live stream of MockItem items, which are randomly generated.<br> `maxInt`: the max value of the int field of the random mock items<br> `maxDouble`: the max value of the double field of the random mock items<br> `interval`: the interval between each two items, in milliseconds |
+| `Function<Void,MultiItemStream>` | `MockItem.asHistory(List<MockObject> mockObjects)` <br> - Provide a list of MockItem items, which are from a given list.<br> `mockObjects`: the list of mock data |
+| `Function<Void,MultiItemStream>` | `MockItem.asRandomHistory(int maxInt, double maxDouble, int count)` <br> - Provide a list of MockItem items, which are randomly generated.<br> `maxInt`: the max value of the int field of the random mock items<br> `maxDouble`: the max value of the double field of the random mock items<br> `count`: the number of random items |
+| `Function<Void,SingleItemStream>` | `MockItem.asItem(MockObject mockObject)` <br> - Provide a MockItem item, which is based on an given MockObject.<br> `mockObject`: the mock data |
 | `Function<Void,SingleItemStream>` | `MockItem.asRandomItem()` <br> - Provide a MockItem item, which is randomly generated. |
 
 ## GroupItem
 Package: `com.github.privacystreams.core.transformations.group`
-
 An item in a stream after grouping operation.
  GroupItem cannot be produced directly, instead, it can be generated using <code>groupBy</code> or <code>localGroupBy</code> operators.
  An GroupItem contains two initial fields:
  1. The field name is the same as the field used to group (e.g. the 1st parameter of <code>groupBy</code>), and the value is the field value;
  2. The field name is `grouped_items`, and the value is a list of the grouped items.
  More fields can be produced with <code>setGroupField</code> operators.
+
 ### Fields
 | Reference | Name | Type | Description |
 |----|----|----|----|
@@ -220,8 +220,8 @@ An item in a stream after grouping operation.
 
 ## DeviceEvent
 Package: `com.github.privacystreams.device`
-
 A DeviceEvent item represents an event about the device.
+
 ### Fields
 | Reference | Name | Type | Description |
 |----|----|----|----|
@@ -232,12 +232,12 @@ A DeviceEvent item represents an event about the device.
 ### Providers
 | Type | Reference & Description |
 |----|----|
-| `Function<Void,MultiItemStream>` | `DeviceEvent.asUpdates()` <br> -  |
+| `Function<Void,MultiItemStream>` | `DeviceEvent.asUpdates()` <br> - Provide a live stream of device events, including screen/boot/battery/ringer events. |
 
 ## WifiAp
 Package: `com.github.privacystreams.device`
-
 A WifiAp item represents the information of a WIFI AP.
+
 ### Fields
 | Reference | Name | Type | Description |
 |----|----|----|----|
@@ -255,8 +255,8 @@ A WifiAp item represents the information of a WIFI AP.
 
 ## Light
 Package: `com.github.privacystreams.environment`
-
 A Light item represents the data read from light sensor.
+
 ### Fields
 | Reference | Name | Type | Description |
 |----|----|----|----|
@@ -270,8 +270,8 @@ A Light item represents the data read from light sensor.
 
 ## Image
 Package: `com.github.privacystreams.image`
-
 An Image item represents an image file.
+
 ### Fields
 | Reference | Name | Type | Description |
 |----|----|----|----|
@@ -286,8 +286,8 @@ An Image item represents an image file.
 
 ## GeoLocation
 Package: `com.github.privacystreams.location`
-
 An GeoLocation item represents a geolocation value.
+
 ### Fields
 | Reference | Name | Type | Description |
 |----|----|----|----|
@@ -300,7 +300,7 @@ An GeoLocation item represents a geolocation value.
 ### Providers
 | Type | Reference & Description |
 |----|----|
-| `Function<Void,MultiItemStream>` | `GeoLocation.asUpdates(String provider, long minTime, float minDistance)` <br> - Provide a live stream of GeoLocation items from device's location sensors. |
+| `Function<Void,MultiItemStream>` | `GeoLocation.asUpdates(String provider, long minTime, float minDistance)` <br> - Provide a live stream of GeoLocation items from device's location sensors.<br> `provider`: the location provider, could be "gps", "network", etc.<br> `minTime`: minimum time interval between location updates, in milliseconds.<br> `minDistance`: minimum distance between location updates, in meters. |
 | `Function<Void,SingleItemStream>` | `GeoLocation.asLastKnown()` <br> - Provide a GeoLocation item, which is the last known location. |
 | `Function<Void,MultiItemStream>` | `GeoLocation.asHistory()` <br> - Provide a list of GeoLocation items, which are the location history of the device. |
 
