@@ -2,7 +2,7 @@
 ## Transformations
 
 | Input -> Output | API & Description |
-|----|----|----|
+|----|----|
 | `PStream->PStream` | **`filter(Function<Item,Boolean> itemChecker)`** <br> Filter the stream by testing an item with a function.  Specifically, keep the items that satisfy the function (aka. the function returns true).  Eg. `filter(eq("x", 100))` will keep the items whose x field is equal to 100.<br> - `itemChecker`: the function to check each item. |
 | `PStream->PStream` | **`filter(String fieldName, TValue fieldValue)`** <br> Filter the stream by checking whether a field equals a value.  Specifically, keep the items in which the field equals the given value.  Eg. `filter("x", 100)` will keep the items whose x field is equal to 100.<br> - `fieldName`: the name of field to check<br> - `fieldValue`: the value to compare with the field |
 | `PStream->PStream` | **`groupBy(String groupField)`** <br> Group the items according to a field.  After grouping, the items in the new stream will only have two fields.  One is the field used for grouping by. Another is "grouped_items" which is a list of grouped Items.  Eg. `groupBy("x")` will group the items with same "x" field,  and the item in the stream after groupping will contain two fields: "x" and "grouped_items".<br> - `groupField`: the field used to group the items in current stream.<br>This transformation will change the order of items. |
@@ -31,7 +31,7 @@
 ## Actions
 
 | Input -> Output | API & Description |
-|----|----|----|
+|----|----|
 | `PStream->Item` | **`getFirst()`** <br> Get the first item in the stream.<br>This action will block current thread. |
 | `PStream->Item` | **`getItemAt(int index)`** <br> Pick the N-th item in the stream. N is the index.<br> - `index`: the index of target item.<br>This action will block current thread. |
 | `PStream->List<Item>` | **`asList()`** <br> Collect the items in the stream to a list.  Each item in the list is an instance of `Item`.<br>This action will block current thread. |
