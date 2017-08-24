@@ -48,7 +48,7 @@ Acceleration.
 
 | Type | API & Description |
 |----|----|
-| `PStreamProvider` | `Acceleration.asUpdates(int sensorDelay)` <br><br> Provide a live stream of sensor readings from accelerometer. |
+| `PStreamProvider` | **`Acceleration.asUpdates(int sensorDelay)`** <br> Provide a live stream of sensor readings from accelerometer. |
 
 ## AirPressure
 
@@ -67,7 +67,7 @@ Air pressure environment sensor.
 
 | Type | API & Description |
 |----|----|
-| `PStreamProvider` | `AirPressure.asUpdates(int sensorDelay)` <br><br> Provide a live stream of sensor readings from air pressure sensor. |
+| `PStreamProvider` | **`AirPressure.asUpdates(int sensorDelay)`** <br> Provide a live stream of sensor readings from air pressure sensor. |
 
 ## AmbientTemperature
 
@@ -86,7 +86,7 @@ Ambient air temperature sensor.
 
 | Type | API & Description |
 |----|----|
-| `PStreamProvider` | `AmbientTemperature.asUpdates(int sensorDelay)` <br><br> Provide a live stream of sensor readings from air temperature sensor. |
+| `PStreamProvider` | **`AmbientTemperature.asUpdates(int sensorDelay)`** <br> Provide a live stream of sensor readings from air temperature sensor. |
 
 ## Audio
 
@@ -107,9 +107,9 @@ An Audio item represents an audio, could be an audio record from microphone,
 
 | Type | API & Description |
 |----|----|
-| `PStreamProvider` | `Audio.record(long duration)` <br><br> Provide an Audio item.  The audio is recorded from microphone for a certain duration of time.  This provider requires `android.permission.RECORD_AUDIO` permission.<br> - `duration`: the time duration of audio. |
-| `PStreamProvider` | `Audio.recordPeriodic(long durationPerRecord, long interval)` <br><br> Provide a live stream of Audio items.  The audios are recorded from microphone periodically every certain time interval,  and each Audio item is a certain duration of time long.  For example, `recordPeriodic(1000, 4000)` will record audio from 0s-1s, 5s-6s, 10s-11s, ...  This provider requires `android.permission.RECORD_AUDIO` permission.<br> - `durationPerRecord`: the time duration of each audio record, in milliseconds.<br> - `interval`: the time interval between each two records, in milliseconds. |
-| `PStreamProvider` | `Audio.getFromStorage()` <br><br> Provide all Audio items in local file system.  This provider requires `android.permission.READ_EXTERNAL_STORAGE` permission. |
+| `PStreamProvider` | **`Audio.record(long duration)`** <br> Provide an Audio item.  The audio is recorded from microphone for a certain duration of time.  This provider requires `android.permission.RECORD_AUDIO` permission.<br> - `duration`: the time duration of audio. |
+| `PStreamProvider` | **`Audio.recordPeriodic(long durationPerRecord, long interval)`** <br> Provide a live stream of Audio items.  The audios are recorded from microphone periodically every certain time interval,  and each Audio item is a certain duration of time long.  For example, `recordPeriodic(1000, 4000)` will record audio from 0s-1s, 5s-6s, 10s-11s, ...  This provider requires `android.permission.RECORD_AUDIO` permission.<br> - `durationPerRecord`: the time duration of each audio record, in milliseconds.<br> - `interval`: the time interval between each two records, in milliseconds. |
+| `PStreamProvider` | **`Audio.getFromStorage()`** <br> Provide all Audio items in local file system.  This provider requires `android.permission.READ_EXTERNAL_STORAGE` permission. |
 
 ## BluetoothDevice
 
@@ -130,7 +130,7 @@ A BluetoothDevice represents a bluetooth device.
 
 | Type | API & Description |
 |----|----|
-| `PStreamProvider` | `BluetoothDevice.getScanResults()` <br><br> Get a stream of scanned bluetooth devices.  This provider requires `android.permission.BLUETOOTH` permission  and `android.permission.BLUETOOTH_ADMIN` permission. |
+| `PStreamProvider` | **`BluetoothDevice.getScanResults()`** <br> Get a stream of scanned bluetooth devices.  This provider requires `android.permission.BLUETOOTH` permission  and `android.permission.BLUETOOTH_ADMIN` permission. |
 
 ## BrowserSearch
 
@@ -149,7 +149,7 @@ Browser search activity.
 
 | Type | API & Description |
 |----|----|
-| `PStreamProvider` | `BrowserSearch.asUpdates()` <br><br> Provide a live stream of BrowserSearch items.  An item will be generated once the user do a search in the browser. |
+| `PStreamProvider` | **`BrowserSearch.asUpdates()`** <br> Provide a live stream of BrowserSearch items.  An item will be generated once the user do a search in the browser. |
 
 ## BrowserVisit
 
@@ -170,7 +170,7 @@ Website visiting event.
 
 | Type | API & Description |
 |----|----|
-| `PStreamProvider` | `BrowserVisit.asUpdates()` <br><br> Provide a live stream of BrowserVisit items.  An item will be generated once the user visit a website in the browser. |
+| `PStreamProvider` | **`BrowserVisit.asUpdates()`** <br> Provide a live stream of BrowserVisit items.  An item will be generated once the user visit a website in the browser. |
 
 ## CalendarEvent
 
@@ -194,7 +194,7 @@ The meta information for a calendar event.
 
 | Type | API & Description |
 |----|----|
-| `PStreamProvider` | `CalendarEvent.getAll()` <br><br> Provide all CalendarEvent items from device's calendar database.  This provider requires `android.permission.READ_CALENDAR` permission. |
+| `PStreamProvider` | **`CalendarEvent.getAll()`** <br> Provide all CalendarEvent items from device's calendar database.  This provider requires `android.permission.READ_CALENDAR` permission. |
 
 ## Call
 
@@ -216,8 +216,8 @@ The information of a phone call.
 
 | Type | API & Description |
 |----|----|
-| `PStreamProvider` | `Call.getLogs()` <br><br> Provide a list of Call items from the device call log.  This provider requires `android.permission.READ_CALL_LOG` permission. |
-| `PStreamProvider` | `Call.asUpdates()` <br><br> Provide a live stream of Call items.  A Call item will be generated if there is a new phone call event.  This provider requires `android.permission.PROCESS_OUTGOING_CALLS` permission  and `android.permission.READ_PHONE_STATE` permission. |
+| `PStreamProvider` | **`Call.getLogs()`** <br> Provide a list of Call items from the device call log.  This provider requires `android.permission.READ_CALL_LOG` permission. |
+| `PStreamProvider` | **`Call.asUpdates()`** <br> Provide a live stream of Call items.  A Call item will be generated if there is a new phone call event.  This provider requires `android.permission.PROCESS_OUTGOING_CALLS` permission  and `android.permission.READ_PHONE_STATE` permission. |
 
 ## Contact
 
@@ -239,7 +239,7 @@ The information of a contact.
 
 | Type | API & Description |
 |----|----|
-| `PStreamProvider` | `Contact.getAll()` <br><br> Provide all Contact items in device's contacts database.  This provider requires `android.permission.READ_CONTACTS` permission. |
+| `PStreamProvider` | **`Contact.getAll()`** <br> Provide all Contact items in device's contacts database.  This provider requires `android.permission.READ_CONTACTS` permission. |
 
 ## DeviceEvent
 
@@ -259,7 +259,7 @@ A DeviceEvent item represents an event about the device.
 
 | Type | API & Description |
 |----|----|
-| `PStreamProvider` | `DeviceEvent.asUpdates()` <br><br> Provide a live stream of device events, including screen/boot/battery/ringer events. |
+| `PStreamProvider` | **`DeviceEvent.asUpdates()`** <br> Provide a live stream of device events, including screen/boot/battery/ringer events. |
 
 ## DeviceState
 
@@ -283,7 +283,7 @@ A DeviceEvent item represents a snapshot of device state.
 
 | Type | API & Description |
 |----|----|
-| `PStreamProvider` | `DeviceState.asUpdates(long interval, int mask)` <br><br> Provide a live stream of device states, including bluetooth, wifi, battery level, and/or foreground apps etc.<br> - `interval`: the interval between each two device state snapshots<br> - `mask`: the mask of device state type, could be `DeviceState.Masks.BT_DEVICE_LIST`, `DeviceState.Masks.WIFI_AP_LIST`, etc. |
+| `PStreamProvider` | **`DeviceState.asUpdates(long interval, int mask)`** <br> Provide a live stream of device states, including bluetooth, wifi, battery level, and/or foreground apps etc.<br> - `interval`: the interval between each two device state snapshots<br> - `mask`: the mask of device state type, could be `DeviceState.Masks.BT_DEVICE_LIST`, `DeviceState.Masks.WIFI_AP_LIST`, etc. |
 
 ## Email
 
@@ -307,8 +307,8 @@ Email.
 
 | Type | API & Description |
 |----|----|
-| `PStreamProvider` | `Email.asGmailHistory(long afterTime, long beforeTime, int maxNumberOfResults)` <br><br> Provide a list of Email items from Gmail.<br> - `afterTime`: the minimum timestamp of emails to get<br> - `beforeTime`: the maximum timestamp of emails to get<br> - `maxNumberOfResults`: the max number of emails to get |
-| `PStreamProvider` | `Email.asGmailUpdates(long frequency)` <br><br> Provide a live stream of Emails from Gmail.  Updates will be generated if there are emails sent or received per hour.<br> - `frequency`: the frequency of checking updates |
+| `PStreamProvider` | **`Email.asGmailHistory(long afterTime, long beforeTime, int maxNumberOfResults)`** <br> Provide a list of Email items from Gmail.<br> - `afterTime`: the minimum timestamp of emails to get<br> - `beforeTime`: the maximum timestamp of emails to get<br> - `maxNumberOfResults`: the max number of emails to get |
+| `PStreamProvider` | **`Email.asGmailUpdates(long frequency)`** <br> Provide a live stream of Emails from Gmail.  Updates will be generated if there are emails sent or received per hour.<br> - `frequency`: the frequency of checking updates |
 
 ## EmptyItem
 
@@ -326,7 +326,7 @@ An empty item.
 
 | Type | API & Description |
 |----|----|
-| `PStreamProvider` | `EmptyItem.asUpdates(long interval)` <br><br> Provide a live stream of EmptyItems. The interval between each two items is a given value. |
+| `PStreamProvider` | **`EmptyItem.asUpdates(long interval)`** <br> Provide a live stream of EmptyItems. The interval between each two items is a given value. |
 
 ## Geolocation
 
@@ -350,9 +350,9 @@ An Geolocation item represents a geolocation value.
 
 | Type | API & Description |
 |----|----|
-| `PStreamProvider` | `Geolocation.asUpdates(long interval, String level)` <br><br> Provide a live stream of Geolocation as the location updates.  This provider requires a location permission based on the location level.  If `level` is `Geolocation.LEVEL_EXACT`, this provider requires `android.permission.ACCESS_COARSE_LOCATION` permission.  If `level` is any other level, this provider requires `android.permission.ACCESS_FINE_LOCATION` permission.<br> - `interval`: The interval between each two location updates.<br> - `level`: The location granularity level, could be               `Geolocation.LEVEL_COUNTRY`, `Geolocation.LEVEL_CITY`, `Geolocation.LEVEL_NEIGHBORHOOD`,               `Geolocation.LEVEL_BUILDING`, or `Geolocation.LEVEL_EXACT`. |
-| `PStreamProvider` | `Geolocation.asLastKnown(String level)` <br><br> Provide an PStream of a Geolocation item, as the last known location.  If `level` is `Geolocation.LEVEL_EXACT`, this provider requires `android.permission.ACCESS_COARSE_LOCATION` permission.  If `level` is any other level, this provider requires `android.permission.ACCESS_FINE_LOCATION` permission.<br> - `level`: The location granularity level, could be               `Geolocation.LEVEL_COUNTRY`, `Geolocation.LEVEL_CITY`, `Geolocation.LEVEL_NEIGHBORHOOD`,               `Geolocation.LEVEL_BUILDING`, or `Geolocation.LEVEL_EXACT`. |
-| `PStreamProvider` | `Geolocation.asCurrent(String level)` <br><br> Provide an PStream of a Geolocation item, as the current location.  If `level` is `Geolocation.LEVEL_EXACT`, this provider requires `android.permission.ACCESS_COARSE_LOCATION` permission.  If `level` is any other level, this provider requires `android.permission.ACCESS_FINE_LOCATION` permission.<br> - `level`: The location granularity level, could be               `Geolocation.LEVEL_COUNTRY`, `Geolocation.LEVEL_CITY`,               `Geolocation.LEVEL_NEIGHBORHOOD`, `Geolocation.LEVEL_BUILDING`,               or `Geolocation.LEVEL_EXACT`. |
+| `PStreamProvider` | **`Geolocation.asUpdates(long interval, String level)`** <br> Provide a live stream of Geolocation as the location updates.  This provider requires a location permission based on the location level.  If `level` is `Geolocation.LEVEL_EXACT`, this provider requires `android.permission.ACCESS_COARSE_LOCATION` permission.  If `level` is any other level, this provider requires `android.permission.ACCESS_FINE_LOCATION` permission.<br> - `interval`: The interval between each two location updates.<br> - `level`: The location granularity level, could be               `Geolocation.LEVEL_COUNTRY`, `Geolocation.LEVEL_CITY`, `Geolocation.LEVEL_NEIGHBORHOOD`,               `Geolocation.LEVEL_BUILDING`, or `Geolocation.LEVEL_EXACT`. |
+| `PStreamProvider` | **`Geolocation.asLastKnown(String level)`** <br> Provide an PStream of a Geolocation item, as the last known location.  If `level` is `Geolocation.LEVEL_EXACT`, this provider requires `android.permission.ACCESS_COARSE_LOCATION` permission.  If `level` is any other level, this provider requires `android.permission.ACCESS_FINE_LOCATION` permission.<br> - `level`: The location granularity level, could be               `Geolocation.LEVEL_COUNTRY`, `Geolocation.LEVEL_CITY`, `Geolocation.LEVEL_NEIGHBORHOOD`,               `Geolocation.LEVEL_BUILDING`, or `Geolocation.LEVEL_EXACT`. |
+| `PStreamProvider` | **`Geolocation.asCurrent(String level)`** <br> Provide an PStream of a Geolocation item, as the current location.  If `level` is `Geolocation.LEVEL_EXACT`, this provider requires `android.permission.ACCESS_COARSE_LOCATION` permission.  If `level` is any other level, this provider requires `android.permission.ACCESS_FINE_LOCATION` permission.<br> - `level`: The location granularity level, could be               `Geolocation.LEVEL_COUNTRY`, `Geolocation.LEVEL_CITY`,               `Geolocation.LEVEL_NEIGHBORHOOD`, `Geolocation.LEVEL_BUILDING`,               or `Geolocation.LEVEL_EXACT`. |
 
 ## Gravity
 
@@ -373,7 +373,7 @@ Gravity sensor.
 
 | Type | API & Description |
 |----|----|
-| `PStreamProvider` | `Gravity.asUpdates(int sensorDelay)` <br><br> Provide a live stream of sensor readings from gravity sensor. |
+| `PStreamProvider` | **`Gravity.asUpdates(int sensorDelay)`** <br> Provide a live stream of sensor readings from gravity sensor. |
 
 ## GroupItem
 
@@ -412,7 +412,7 @@ Gyroscope.
 
 | Type | API & Description |
 |----|----|
-| `PStreamProvider` | `Gyroscope.asUpdates(int sensorDelay)` <br><br> Provide a live stream of sensor readings from gyroscope. |
+| `PStreamProvider` | **`Gyroscope.asUpdates(int sensorDelay)`** <br> Provide a live stream of sensor readings from gyroscope. |
 
 ## Image
 
@@ -437,8 +437,8 @@ An Image item represents an image, could be an image file from storage, etc.
 
 | Type | API & Description |
 |----|----|
-| `PStreamProvider` | `Image.takeFromCamera()` <br><br> Provide an PStream with an Image item, which represents a photo taken from camera.  This provider requires `android.permission.CAMERA` permission  and `android.permission.WRITE_EXTERNAL_STORAGE` permission. |
-| `PStreamProvider` | `Image.getFromStorage()` <br><br> Provide a stream of all Image items in local file system.  This provider requires `android.permission.READ_EXTERNAL_STORAGE` permission. |
+| `PStreamProvider` | **`Image.takeFromCamera()`** <br> Provide an PStream with an Image item, which represents a photo taken from camera.  This provider requires `android.permission.CAMERA` permission  and `android.permission.WRITE_EXTERNAL_STORAGE` permission. |
+| `PStreamProvider` | **`Image.getFromStorage()`** <br> Provide a stream of all Image items in local file system.  This provider requires `android.permission.READ_EXTERNAL_STORAGE` permission. |
 
 ## Item
 
@@ -470,7 +470,7 @@ Light environment sensor.
 
 | Type | API & Description |
 |----|----|
-| `PStreamProvider` | `Light.asUpdates(int sensorDelay)` <br><br> Provide a live stream of sensor readings from light sensor. |
+| `PStreamProvider` | **`Light.asUpdates(int sensorDelay)`** <br> Provide a live stream of sensor readings from light sensor. |
 
 ## LinearAcceleration
 
@@ -491,7 +491,7 @@ Linear acceleration.
 
 | Type | API & Description |
 |----|----|
-| `PStreamProvider` | `LinearAcceleration.asUpdates(int sensorDelay)` <br><br> Provide a live stream of sensor readings from linear acceleration sensor. |
+| `PStreamProvider` | **`LinearAcceleration.asUpdates(int sensorDelay)`** <br> Provide a live stream of sensor readings from linear acceleration sensor. |
 
 ## Message
 
@@ -514,9 +514,9 @@ A text message. It could be from SMS, WhatsApp, Facebook, etc.
 
 | Type | API & Description |
 |----|----|
-| `PStreamProvider` | `Message.asUpdatesInIM()` <br><br> Provide a live stream of new Message items in Instant Messenger (IM) apps, including WhatsApp and Facebook.  This provider requires Accessibility service turned on. |
-| `PStreamProvider` | `Message.asIncomingSMS()` <br><br> Provide a live stream of new incoming Message items from the Android Short Message Service (SMS).  This provider requires `android.permission.RECEIVE_SMS` permission. |
-| `PStreamProvider` | `Message.getAllSMS()` <br><br> Provide all Message items from Android Short Message Service SMS.  This provider requires `android.permission.READ_SMS` permission. |
+| `PStreamProvider` | **`Message.asUpdatesInIM()`** <br> Provide a live stream of new Message items in Instant Messenger (IM) apps, including WhatsApp and Facebook.  This provider requires Accessibility service turned on. |
+| `PStreamProvider` | **`Message.asIncomingSMS()`** <br> Provide a live stream of new incoming Message items from the Android Short Message Service (SMS).  This provider requires `android.permission.RECEIVE_SMS` permission. |
+| `PStreamProvider` | **`Message.getAllSMS()`** <br> Provide all Message items from Android Short Message Service SMS.  This provider requires `android.permission.READ_SMS` permission. |
 
 ## MockItem
 
@@ -554,7 +554,7 @@ An Notification item represents a received notification.
 
 | Type | API & Description |
 |----|----|
-| `PStreamProvider` | `Notification.asUpdates()` <br><br> Provide a list of Notification items from Notification catch result. |
+| `PStreamProvider` | **`Notification.asUpdates()`** <br> Provide a list of Notification items from Notification catch result. |
 
 ## RelativeHumidity
 
@@ -573,7 +573,7 @@ Ambient relative humidity sensor.
 
 | Type | API & Description |
 |----|----|
-| `PStreamProvider` | `RelativeHumidity.asUpdates(int sensorDelay)` <br><br> Provide a live stream of sensor readings from ambient relative humidity sensor. |
+| `PStreamProvider` | **`RelativeHumidity.asUpdates(int sensorDelay)`** <br> Provide a live stream of sensor readings from ambient relative humidity sensor. |
 
 ## RotationVector
 
@@ -595,7 +595,7 @@ Rotation vector sensor.
 
 | Type | API & Description |
 |----|----|
-| `PStreamProvider` | `RotationVector.asUpdates(int sensorDelay)` <br><br> Provide a live stream of sensor readings from rotation vector sensor. |
+| `PStreamProvider` | **`RotationVector.asUpdates(int sensorDelay)`** <br> Provide a live stream of sensor readings from rotation vector sensor. |
 
 ## StepCounter
 
@@ -614,7 +614,7 @@ Step counter.
 
 | Type | API & Description |
 |----|----|
-| `PStreamProvider` | `StepCounter.asUpdates(int sensorDelay)` <br><br> Provide a live stream of sensor readings from the step counter. |
+| `PStreamProvider` | **`StepCounter.asUpdates(int sensorDelay)`** <br> Provide a live stream of sensor readings from the step counter. |
 
 ## TestItem
 
@@ -636,10 +636,10 @@ A random item for testing.
 
 | Type | API & Description |
 |----|----|
-| `PStreamProvider` | `TestItem.asUpdatesFrom(List<TestObject> testObjects, long interval)` <br><br> Provide a live stream of TestItem items, which are from a given list.<br> - `testObjects`: the list of mock data<br> - `interval`: the interval between each two items, in milliseconds |
-| `PStreamProvider` | `TestItem.asUpdates(int maxInt, double maxDouble, long interval)` <br><br> Provide a live stream of TestItem items, which are randomly generated.<br> - `maxInt`: the max value of the int field of the random mock items<br> - `maxDouble`: the max value of the double field of the random mock items<br> - `interval`: the interval between each two items, in milliseconds |
-| `PStreamProvider` | `TestItem.getAllFrom(List<TestObject> testObjects)` <br><br> Provide a stream of existing TestItem items, which are from a given list.<br> - `testObjects`: the list of mock data |
-| `PStreamProvider` | `TestItem.getAllRandom(int maxInt, double maxDouble, int count)` <br><br> Provide a list of TestItem items, which are randomly generated.<br> - `maxInt`: the max value of the int field of the random mock items<br> - `maxDouble`: the max value of the double field of the random mock items<br> - `count`: the number of random items |
+| `PStreamProvider` | **`TestItem.asUpdatesFrom(List<TestObject> testObjects, long interval)`** <br> Provide a live stream of TestItem items, which are from a given list.<br> - `testObjects`: the list of mock data<br> - `interval`: the interval between each two items, in milliseconds |
+| `PStreamProvider` | **`TestItem.asUpdates(int maxInt, double maxDouble, long interval)`** <br> Provide a live stream of TestItem items, which are randomly generated.<br> - `maxInt`: the max value of the int field of the random mock items<br> - `maxDouble`: the max value of the double field of the random mock items<br> - `interval`: the interval between each two items, in milliseconds |
+| `PStreamProvider` | **`TestItem.getAllFrom(List<TestObject> testObjects)`** <br> Provide a stream of existing TestItem items, which are from a given list.<br> - `testObjects`: the list of mock data |
+| `PStreamProvider` | **`TestItem.getAllRandom(int maxInt, double maxDouble, int count)`** <br> Provide a list of TestItem items, which are randomly generated.<br> - `maxInt`: the max value of the int field of the random mock items<br> - `maxDouble`: the max value of the double field of the random mock items<br> - `count`: the number of random items |
 
 ## WifiAp
 
@@ -663,5 +663,5 @@ A WifiAp item represents the information of a WIFI AP.
 
 | Type | API & Description |
 |----|----|
-| `PStreamProvider` | `WifiAp.getScanResults()` <br><br> Provide a list of WifiAp items from WIFI scan result.  This provider requires `android.permission.ACCESS_COARSE_LOCATION`,  `android.permission.CHANGE_WIFI_STATE`, and `android.permission.ACCESS_WIFI_STATE` permission. |
+| `PStreamProvider` | **`WifiAp.getScanResults()`** <br> Provide a list of WifiAp items from WIFI scan result.  This provider requires `android.permission.ACCESS_COARSE_LOCATION`,  `android.permission.CHANGE_WIFI_STATE`, and `android.permission.ACCESS_WIFI_STATE` permission. |
 
